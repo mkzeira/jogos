@@ -1,0 +1,82 @@
+[
+  {
+    "id": "26.3",
+    "type": "release",
+    "releaseTime": "2026-09-15T11:23:02+00:00",
+    "url": "https://piston-data.mojang.com/v1/objects/e877b6a07acd633fb3bb475002175cec036e7b87/client.jar",
+    "size": 41483720,
+    "sha1": "e877b6a07acd633fb3bb475002175cec036e7b87",
+    "jarPath": "versions/26.3/client.jar",
+    "jarUrl": "https://raw.githubusercontent.com/mkzeira/jogos/main/minecraft/versions/26.3/client.jar"
+  },
+  {
+    "id": "1.21.1",
+    "type": "release",
+    "releaseTime": "2024-08-08T12:24:45+00:00",
+    "url": "https://piston-data.mojang.com/v1/objects/30c73b1c5da787909b2f73340419fdf13b9def88/client.jar",
+    "size": 26836906,
+    "sha1": "30c73b1c5da787909b2f73340419fdf13b9def88",
+    "jarPath": "versions/1.21.1/client.jar",
+    "jarUrl": "https://raw.githubusercontent.com/mkzeira/jogos/main/minecraft/versions/1.21.1/client.jar"
+  },
+  {
+    "id": "1.20.4",
+    "type": "release",
+    "releaseTime": "2023-12-07T12:56:20+00:00",
+    "url": "https://piston-data.mojang.com/v1/objects/fd19469fed4a4b4c15b2d5133985f0e3e7816a8a/client.jar",
+    "size": 24445539,
+    "sha1": "fd19469fed4a4b4c15b2d5133985f0e3e7816a8a",
+    "jarPath": "versions/1.20.4/client.jar",
+    "jarUrl": "https://raw.githubusercontent.com/mkzeira/jogos/main/minecraft/versions/1.20.4/client.jar"
+  },
+  {
+    "id": "1.18.2",
+    "type": "release",
+    "releaseTime": "2022-02-28T10:42:45+00:00",
+    "url": "https://piston-data.mojang.com/v1/objects/2e9a3e3107cca00d6bc9c97bf7d149cae163ef21/client.jar",
+    "size": 20259661,
+    "sha1": "2e9a3e3107cca00d6bc9c97bf7d149cae163ef21",
+    "jarPath": "versions/1.18.2/client.jar",
+    "jarUrl": "https://raw.githubusercontent.com/mkzeira/jogos/main/minecraft/versions/1.18.2/client.jar"
+  },
+  {
+    "id": "1.16.5",
+    "type": "release",
+    "releaseTime": "2021-01-14T16:05:32+00:00",
+    "url": "https://piston-data.mojang.com/v1/objects/37fd3c903861eeff3bc24b71eed48f828b5269c8/client.jar",
+    "size": 17547153,
+    "sha1": "37fd3c903861eeff3bc24b71eed48f828b5269c8",
+    "jarPath": "versions/1.16.5/client.jar",
+    "jarUrl": "https://raw.githubusercontent.com/mkzeira/jogos/main/minecraft/versions/1.16.5/client.jar"
+  },
+  {
+    "id": "1.12.2",
+    "type": "release",
+    "releaseTime": "2017-09-18T08:39:46+00:00",
+    "url": "https://piston-data.mojang.com/v1/objects/0f275bc1547d01fa5f56ba34bdc87d981ee12daf/client.jar",
+    "size": 10180113,
+    "sha1": "0f275bc1547d01fa5f56ba34bdc87d981ee12daf",
+    "jarPath": "versions/1.12.2/client.jar",
+    "jarUrl": "https://raw.githubusercontent.com/mkzeira/jogos/main/minecraft/versions/1.12.2/client.jar"
+  },
+  {
+    "id": "1.8.9",
+    "type": "release",
+    "releaseTime": "2015-12-03T09:24:39+00:00",
+    "url": "https://launcher.mojang.com/v1/objects/3870888a6c3d349d3771a3e9d16c9bf5e076b908/client.jar",
+    "size": 8461484,
+    "sha1": "3870888a6c3d349d3771a3e9d16c9bf5e076b908",
+    "jarPath": "versions/1.8.9/client.jar",
+    "jarUrl": "https://raw.githubusercontent.com/mkzeira/jogos/main/minecraft/versions/1.8.9/client.jar"
+  },
+  {
+    "id": "1.7.10",
+    "type": "release",
+    "releaseTime": "2014-05-14T17:29:23+00:00",
+    "url": "https://launcher.mojang.com/v1/objects/e80d9b3bf5085002218d4be59e668bac718abbc6/client.jar",
+    "size": 5256245,
+    "sha1": "e80d9b3bf5085002218d4be59e668bac718abbc6",
+    "jarPath": "versions/1.7.10/client.jar",
+    "jarUrl": "https://raw.githubusercontent.com/mkzeira/jogos/main/minecraft/versions/1.7.10/client.jar"
+  }
+]
