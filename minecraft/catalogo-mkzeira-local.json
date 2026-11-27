@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "objectId": "1000000000",
+    "title": "Minecraft",
+    "iconUrl": "https://www.minecraft.net/content/dam/minecraftnet/franchise/logos/minecraft-creeper-face.jpg",
+    "libraryHeroImageUrl": "https://shared.steamstatic.com/store_item_assets/steam/apps/1928870/library_hero.jpg",
+    "libraryImageUrl": "https://shared.steamstatic.com/store_item_assets/steam/apps/1928870/header.jpg",
+    "logoImageUrl": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/logos/Global-Header_MCPrimary-Logo_300x51_no-fixed-dimension.svg",
+    "coverImageUrl": "https://shared.steamstatic.com/store_item_assets/steam/apps/1928870/library_600x900_2x.jpg",
+    "genres": ["Sandbox", "Survival"],
+    "developer": "Mojang Studios",
+    "publisher": "Xbox Game Studios",
+    "releaseDate": "2011-11-18",
+    "description": "Construa, explore e sobreviva em mundos infinitos feitos de blocos."
+  }
+]
