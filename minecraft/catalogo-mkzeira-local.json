@@ -7,6 +7,18 @@
     "libraryImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Minecraft_-_Lush_caves.jpg",
     "logoImageUrl": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/logos/Global-Header_MCPrimary-Logo_300x51_no-fixed-dimension.svg",
     "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Minecraft_-_Deep_Dark.png",
+    "pcRequirements": {
+      "minimum": "<ul><li>Sistema operacional: Windows 7 ou superior, 64 bits</li><li>Processador: Intel Core 2 Duo 2,2 GHz ou AMD Athlon 64 2,8 GHz</li><li>Memória: 4 GB de RAM</li><li>Placa de vídeo: Intel HD Graphics 4000, NVIDIA GeForce 400 Series ou AMD Radeon HD 7000, com OpenGL 4.6</li><li>Armazenamento: 1 GB disponível</li></ul>",
+      "recommended": "<ul><li>Sistema operacional: Windows 10, 64 bits</li><li>Processador: Intel Core i5-6600K ou AMD Ryzen 3 2300X</li><li>Memória: 8 GB de RAM</li><li>Placa de vídeo: NVIDIA GeForce GTX 1050 Ti ou AMD Radeon RX 470, com OpenGL 4.6</li><li>Armazenamento: 4 GB disponíveis, preferencialmente em SSD</li></ul>"
+    },
+    "macRequirements": {
+      "minimum": "<ul><li>Sistema operacional: macOS 10.12 Sierra ou superior</li><li>Processador: Intel Core 2 Duo</li><li>Memória: 4 GB de RAM</li><li>Placa de vídeo: Intel HD Graphics 4000 com OpenGL 4.6</li><li>Armazenamento: 1 GB disponível</li></ul>",
+      "recommended": "<ul><li>Sistema operacional: macOS 10.15 Catalina ou superior</li><li>Processador: Intel Core i5</li><li>Memória: 8 GB de RAM</li><li>Placa de vídeo: Intel Iris Plus Graphics 640 ou superior com OpenGL 4.6</li><li>Armazenamento: 4 GB disponíveis, preferencialmente em SSD</li></ul>"
+    },
+    "linuxRequirements": {
+      "minimum": "<ul><li>Sistema operacional: Ubuntu 16.04, Debian 9 ou equivalente, 64 bits</li><li>Processador: Intel Core 2 Duo 2,2 GHz ou AMD Athlon 64 2,8 GHz</li><li>Memória: 4 GB de RAM</li><li>Placa de vídeo: OpenGL 4.6</li><li>Armazenamento: 1 GB disponível</li></ul>",
+      "recommended": "<ul><li>Sistema operacional: Ubuntu 20.04 ou equivalente, 64 bits</li><li>Processador: Intel Core i5-6600K ou AMD Ryzen 3 2300X</li><li>Memória: 8 GB de RAM</li><li>Placa de vídeo: NVIDIA GeForce GTX 1050 Ti ou AMD Radeon RX 470, com OpenGL 4.6</li><li>Armazenamento: 4 GB disponíveis, preferencialmente em SSD</li></ul>"
+    },
     "genres": ["Sandbox", "Survival"],
     "developer": "Mojang Studios",
     "publisher": "Xbox Game Studios",
